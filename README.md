@@ -31,9 +31,9 @@ Predict on test data, plot actual vs. predicted prices.
 
 ## PROGRAM
 
-### Name:Sabarish A
+### Name:THARUN DP
 
-### Register Number:21222523032
+### Register Number:21222540172
 
 ```
 import numpy as np
